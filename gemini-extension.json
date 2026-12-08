@@ -1,0 +1,25 @@
+{
+  "name": "mcp-us-building-permits",
+  "version": "1.0.4",
+  "description": "MCP server for US Building Permits: city permits with contractor, value, and address.",
+  "mcpServers": {
+    "mcp-us-building-permits": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-us-building-permits"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
