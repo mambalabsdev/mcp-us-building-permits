@@ -1,0 +1,52 @@
+{
+  "name": "mamba-us-building-permits",
+  "displayName": "US Building Permits",
+  "version": "1.0.4",
+  "description": "MCP server for US Building Permits: city permits with contractor, value, and address.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/us-building-permits",
+  "repository": "https://github.com/mambalabsdev/mcp-us-building-permits",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "building-permits",
+    "construction-leads",
+    "contractor-leads",
+    "open-data",
+    "real-estate",
+    "lead-generation",
+    "permits",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/us-building-permits",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-us-building-permits/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-us-building-permits": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-us-building-permits@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
