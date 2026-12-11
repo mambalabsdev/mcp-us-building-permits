@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs US Building Permits actor on Apify. City building permits as rows.
 
+![US Building Permits output sample](docs/screenshots/us-building-permits.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
