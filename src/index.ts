@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search US building permits",
     description:
-      "Building permits issued in New York, Los Angeles, Chicago, San Francisco, Austin, and Seattle, from each city's open data portal. Filter by issue date window, minimum job value, keywords in the description, and whether a contractor is named. Returns one row per permit, newest first, with permit number, type, description, status, dates, value, address, coordinates, and the contractor name, phone, or license where the city publishes them, plus a free summary row per city.",
+      "Building permits issued in New York, Los Angeles, Chicago, San Francisco, Austin, and Seattle, from each city's open data portal. Filter by issue date window, minimum job value, keywords in the description, and whether a contractor is named. Returns one row per permit, newest first, with permit number, type, description, status, dates, value, address, coordinates, trade tags with the words that matched (trade_tags, trade_matched_terms: solar, roofing, hvac, plumbing, electrical, pool, and more), and the contractor name, phone, or license where the city publishes them, plus a free summary row per city.",
     annotations: {
       title: "Search US building permits",
       readOnlyHint: false,

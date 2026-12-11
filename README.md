@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs US Building Permits actor on Apify. City buildi
 
 ## What it does
 
-Reads issued building permits from the open data portals of New York, Los Angeles, Chicago, San Francisco, Austin, and Seattle, filtered by date, value, and keywords, and returns one row per permit with the contractor where the city publishes one.
+Reads issued building permits from the open data portals of New York, Los Angeles, Chicago, San Francisco, Austin, and Seattle, filtered by date, value, and keywords, and returns one row per permit, tagged by trade (solar, roofing, HVAC, plumbing, electrical, pool, and more) with the words that matched, and the contractor where the city publishes one.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
